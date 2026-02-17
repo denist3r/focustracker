@@ -6,14 +6,75 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3D261BBC2F44FFAF00F7E9A9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D261BBB2F44FFAF00F7E9A9 /* WidgetKit.framework */; };
+		3D261BBE2F44FFAF00F7E9A9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D261BBD2F44FFAF00F7E9A9 /* SwiftUI.framework */; };
+		3D261BCD2F44FFB000F7E9A9 /* FocusStatusWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3D261BB92F44FFAF00F7E9A9 /* FocusStatusWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3D261BCB2F44FFB000F7E9A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D261B9F2F44FF7200F7E9A9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D261BB82F44FFAF00F7E9A9;
+			remoteInfo = FocusStatusWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3D261BD22F44FFB000F7E9A9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3D261BCD2F44FFB000F7E9A9 /* FocusStatusWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		3D261BA72F44FF7200F7E9A9 /* FocusTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D261BB92F44FFAF00F7E9A9 /* FocusStatusWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FocusStatusWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D261BBB2F44FFAF00F7E9A9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		3D261BBD2F44FFAF00F7E9A9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3D261BD42F45000000F7E9A9 /* Exceptions for "FocusTracker" folder in "FocusTracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3D261BA62F44FF7200F7E9A9 /* FocusTracker */;
+		};
+		3D261BCE2F44FFB000F7E9A9 /* Exceptions for "FocusStatusWidget" folder in "FocusStatusWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3D261BB82F44FFAF00F7E9A9 /* FocusStatusWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3D261BA92F44FF7200F7E9A9 /* FocusTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3D261BD42F45000000F7E9A9 /* Exceptions for "FocusTracker" folder in "FocusTracker" target */,
+			);
 			path = FocusTracker;
+			sourceTree = "<group>";
+		};
+		3D261BBF2F44FFAF00F7E9A9 /* FocusStatusWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3D261BCE2F44FFB000F7E9A9 /* Exceptions for "FocusStatusWidget" folder in "FocusStatusWidgetExtension" target */,
+			);
+			path = FocusStatusWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +87,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3D261BB62F44FFAF00F7E9A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D261BBE2F44FFAF00F7E9A9 /* SwiftUI.framework in Frameworks */,
+				3D261BBC2F44FFAF00F7E9A9 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +103,8 @@
 			isa = PBXGroup;
 			children = (
 				3D261BA92F44FF7200F7E9A9 /* FocusTracker */,
+				3D261BBF2F44FFAF00F7E9A9 /* FocusStatusWidget */,
+				3D261BBA2F44FFAF00F7E9A9 /* Frameworks */,
 				3D261BA82F44FF7200F7E9A9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +113,18 @@
 			isa = PBXGroup;
 			children = (
 				3D261BA72F44FF7200F7E9A9 /* FocusTracker.app */,
+				3D261BB92F44FFAF00F7E9A9 /* FocusStatusWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3D261BBA2F44FFAF00F7E9A9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3D261BBB2F44FFAF00F7E9A9 /* WidgetKit.framework */,
+				3D261BBD2F44FFAF00F7E9A9 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +137,12 @@
 				3D261BA32F44FF7200F7E9A9 /* Sources */,
 				3D261BA42F44FF7200F7E9A9 /* Frameworks */,
 				3D261BA52F44FF7200F7E9A9 /* Resources */,
+				3D261BD22F44FFB000F7E9A9 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				3D261BCC2F44FFB000F7E9A9 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				3D261BA92F44FF7200F7E9A9 /* FocusTracker */,
@@ -69,6 +153,28 @@
 			productName = FocusTracker;
 			productReference = 3D261BA72F44FF7200F7E9A9 /* FocusTracker.app */;
 			productType = "com.apple.product-type.application";
+		};
+		3D261BB82F44FFAF00F7E9A9 /* FocusStatusWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D261BCF2F44FFB000F7E9A9 /* Build configuration list for PBXNativeTarget "FocusStatusWidgetExtension" */;
+			buildPhases = (
+				3D261BB52F44FFAF00F7E9A9 /* Sources */,
+				3D261BB62F44FFAF00F7E9A9 /* Frameworks */,
+				3D261BB72F44FFAF00F7E9A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3D261BBF2F44FFAF00F7E9A9 /* FocusStatusWidget */,
+			);
+			name = FocusStatusWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = FocusStatusWidgetExtension;
+			productReference = 3D261BB92F44FFAF00F7E9A9 /* FocusStatusWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +187,9 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					3D261BA62F44FF7200F7E9A9 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					3D261BB82F44FFAF00F7E9A9 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -100,12 +209,20 @@
 			projectRoot = "";
 			targets = (
 				3D261BA62F44FF7200F7E9A9 /* FocusTracker */,
+				3D261BB82F44FFAF00F7E9A9 /* FocusStatusWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		3D261BA52F44FF7200F7E9A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D261BB72F44FFAF00F7E9A9 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +239,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3D261BB52F44FFAF00F7E9A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D261BCC2F44FFB000F7E9A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D261BB82F44FFAF00F7E9A9 /* FocusStatusWidgetExtension */;
+			targetProxy = 3D261BCB2F44FFB000F7E9A9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		3D261BB02F44FF7400F7E9A9 /* Debug */ = {
@@ -251,10 +383,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusTracker/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -281,10 +414,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusTracker/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -297,6 +431,66 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3D261BD02F44FFB000F7E9A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusStatusWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusStatusWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = denister.FocusTracker.FocusStatusWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3D261BD12F44FFB000F7E9A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusStatusWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusStatusWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = denister.FocusTracker.FocusStatusWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -320,6 +514,15 @@
 			buildConfigurations = (
 				3D261BB32F44FF7400F7E9A9 /* Debug */,
 				3D261BB42F44FF7400F7E9A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D261BCF2F44FFB000F7E9A9 /* Build configuration list for PBXNativeTarget "FocusStatusWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D261BD02F44FFB000F7E9A9 /* Debug */,
+				3D261BD12F44FFB000F7E9A9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
